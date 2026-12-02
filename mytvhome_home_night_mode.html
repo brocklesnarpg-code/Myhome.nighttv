@@ -1,0 +1,458 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyTVHome — Home (Night Mode)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="570947969bb97cbf===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#38BDF8',
+        'focus-ring': '#FFFFFF',
+        'light-primary': '#00668A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#38BDF8',
+        'light-on-primary-container': '#004965',
+        'light-secondary': '#3B6379',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#BDE5FF',
+        'light-on-secondary-container': '#40677E',
+        'light-tertiary': '#855300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#F5FAFF',
+        'light-on-background': '#171C20',
+        'light-surface': '#F5FAFF',
+        'light-surface-container-low': '#EFF4F9',
+        'light-surface-container': '#EAEEF3',
+        'light-surface-container-high': '#E4E9EE',
+        'light-surface-container-highest': '#DEE3E8',
+        'light-on-surface': '#171C20',
+        'light-on-surface-variant': '#3E484F',
+        'light-outline': '#6E7980',
+        'light-outline-variant': '#BDC8D1',
+        'dark-primary': '#8ED5FF',
+        'dark-on-primary': '#00354A',
+        'dark-primary-container': '#38BDF8',
+        'dark-on-primary-container': '#004965',
+        'dark-secondary': '#A4CCE6',
+        'dark-on-secondary': '#023449',
+        'dark-secondary-container': '#214B61',
+        'dark-on-secondary-container': '#92BAD4',
+        'dark-tertiary': '#FFC176',
+        'dark-on-tertiary': '#472A00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#0F1418',
+        'dark-on-background': '#DEE3E8',
+        'dark-surface': '#0F1418',
+        'dark-surface-container-low': '#171C20',
+        'dark-surface-container': '#1B2024',
+        'dark-surface-container-high': '#252B2E',
+        'dark-surface-container-highest': '#303539',
+        'dark-on-surface': '#DEE3E8',
+        'dark-on-surface-variant': '#BDC8D1',
+        'dark-outline': '#87929A',
+        'dark-outline-variant': '#3E484F',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '28px',
+        'xl': '36px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '56px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'focus-lift': '180ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'focus-lift': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'focus-lift': 'cubic-bezier(0.2, 0.8, 0.2, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@600;700&amp;family=Instrument+Sans:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .tv-focusable { transition: transform 180ms cubic-bezier(0.2, 0.8, 0.2, 1), border-color 180ms ease-out, box-shadow 180ms ease-out; }
+    .tv-focusable.is-focused, .tv-focusable:focus-visible { outline: none; transform: scale(1.06); border-color: #FFFFFF; box-shadow: 0 20px 40px rgba(0, 0, 0, 0.55), 0 0 0 2px #FFFFFF; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+  <div id="tv-root" class="relative min-h-[1024px] w-full overflow-hidden flex flex-col justify-between p-page-margin" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Full-bleed Aerial Wallpaper (Night Mode) -->
+    <img id="wallpaper-img" src="https://lh3.googleusercontent.com/aida/ALJJyrCSFxA3Fclrwa3Nais5BLHkafeWiY5xidhNOth-9lx2FK2gW9ykPdAtUMbowtcaEH6IoBTPmvxZlyX5JulLmu-AAYO4ofodGo3y_Wkg3CFySzGtAP6ya2a6zQBJBDrWWmuGP6kqRhRvgzuudr27xeVAnyQMg08xC2ZJgACLDie3n_8R9HVUwczjH4RfGXJjrUDuFrwcjqSClMIFFOQVrl8CteJX8B3nbQabKetoV7oNCHvDfxgsStFLF2KAm9hovg" alt="Aerial alpine lake wallpaper" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-surface-enter" data-stitch-original-src="f251aeb4484915fa===../../images/wallpaper_alpine_lake.jpg">
+    <!-- Light edge scrim so vivid aerial wallpaper stays bright and visible -->
+    <div id="wallpaper-scrim" class="absolute inset-0 bg-gradient-to-b from-dark-surface/35 via-transparent to-dark-surface/45 pointer-events-none"></div>
+
+    <!-- Top Bar: Profile + Now Playing (Left) & Clock + Weather + Actions (Right) -->
+    <header class="relative z-10 flex items-start justify-between gap-gutter-lg">
+      <!-- Left: Profile Selector & Now Playing Pill -->
+      <div class="flex items-center gap-gutter-md">
+        <button type="button" data-nav-row="0" data-nav-col="0" data-action="profile" class="tv-focusable flex items-center gap-gutter-sm pl-2 pr-5 py-2 rounded-full bg-dark-surface/35 backdrop-blur-xl border border-focus-ring/25 text-dark-on-surface">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDxc6V93wTAzunOFlbOwTONljdknonrR-SmViO3_3Oh567SBlp9goRplerI0c7cFTMh2Sh3W_nUUPiUWXhuWfV1DKNX2gEO85FhRX2IMdk3vEY3x_8afinIdbu1X1CozcJnSK2faRkpJ2i0Pi9zj5-TlqjIPcDpp8nWsNaxoCxazyb85EUxvgHXaPO1g_b15_NdQA8r_UMzdc6yJ-HpIzWpx-UKyPT6f8MLVjtsogIC4k0pLmA" alt="Alex profile avatar" class="w-9 h-9 rounded-full object-cover" data-stitch-original-src="380d7192b6787ade===../../images/avatar_alex.jpg">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Alex</span>
+          <span class="material-symbols-outlined text-title-md text-dark-on-surface-variant" aria-hidden="true">expand_more</span>
+        </button>
+
+        <button type="button" data-nav-row="0" data-nav-col="1" data-action="now-playing" class="tv-focusable flex items-center gap-gutter-sm px-4 py-2 rounded-full bg-dark-surface/35 backdrop-blur-xl border border-focus-ring/25 text-dark-on-surface">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPPu3Vv49XlVuILR0J3B8jmgiPGJJNvEcWcqTFJVdMUZhiBOaB8dWKgAQr_-Y-2v_pNaLpKNORZy3cVstx0kamkdTnj8CjH8LWoHJGz5XiDrawpPAK-86QSYlLC-u8bCHVh5MhvyO9GAvDUD6h_zl1aceCrwYudc3CHgJyEIYDEOh7nSuFgNT4v6akTcuTh7wjdVVQieYk1EFWYZIxj984cT29W3flnFrDdpQLTXD-gP5NG8gQzOcfa7uR" alt="Ambient Horizons cover" class="w-8 h-8 rounded-sm object-cover" data-stitch-original-src="e3fc617e551e7112===../../images/album_art_ambient.jpg">
+          <div class="flex flex-col text-left">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary">Now Playing</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Midnight Drift · K. Solis</span>
+          </div>
+          <span id="play-state-icon" class="material-symbols-outlined text-title-lg text-dark-on-surface ml-1" aria-hidden="true">pause_circle</span>
+        </button>
+      </div>
+
+      <!-- Right: Liquid Glass Clock & Open-Meteo Weather Widget + System Triggers -->
+      <div class="flex items-start gap-gutter-md">
+        <button type="button" id="weather-widget-btn" data-nav-row="0" data-nav-col="2" data-action="weather" aria-label="Weather and Clock Widget" class="tv-focusable flex items-center gap-gutter-lg px-5 py-3 rounded-lg bg-dark-surface/35 backdrop-blur-xl border border-focus-ring/25 text-left">
+          <div class="flex items-center gap-gutter-sm pr-gutter-md border-r border-focus-ring/20">
+            <span id="home-weather-icon" class="material-symbols-outlined text-headline-lg text-dark-primary" aria-hidden="true">partly_cloudy_day</span>
+            <div class="flex flex-col">
+              <div class="flex items-baseline gap-2">
+                <span id="home-weather-temp" data-design-text-token="headline-md" class="font-headline text-headline-md tabular-nums text-dark-on-surface">18°C</span>
+                <span id="home-weather-cond" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface">Partly Cloudy</span>
+              </div>
+              <span id="home-weather-city" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Seattle · H:20° L:11°</span>
+            </div>
+          </div>
+          <div class="flex flex-col items-end text-right">
+            <div id="clock-display" data-design-text-token="headline-lg" class="font-headline text-headline-lg tabular-nums text-dark-on-surface">8:17 PM</div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Tue, Dec 1</span>
+          </div>
+        </button>
+
+        <div class="flex items-center gap-gutter-sm pt-2">
+          <button type="button" id="mode-toggle-btn" data-nav-row="0" data-nav-col="3" data-action="toggle-mode" aria-label="Switch Night and Classic Mode" class="tv-focusable h-12 px-4 rounded-full bg-dark-surface/35 backdrop-blur-xl border border-focus-ring/25 flex items-center gap-2 text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">dark_mode</span>
+            <span id="mode-label" data-design-text-token="label-sm" class="font-label text-label-sm">Night Mode</span>
+          </button>
+
+          <button type="button" data-nav-row="0" data-nav-col="4" data-action="quick-controls" aria-label="Open Quick Controls" class="tv-focusable w-12 h-12 rounded-full bg-dark-surface/35 backdrop-blur-xl border border-focus-ring/25 flex items-center justify-center text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">tune</span>
+          </button>
+
+          <button type="button" data-nav-row="0" data-nav-col="5" data-action="settings" aria-label="Open Home Settings" class="tv-focusable w-12 h-12 rounded-full bg-dark-surface/35 backdrop-blur-xl border border-focus-ring/25 flex items-center justify-center text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">settings</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Bottom Content Area: Liquid Glass Dock + Keep Watching Shelf -->
+    <main class="relative z-10 flex flex-col gap-gutter-lg mt-auto">
+      <!-- Liquid Glass Dock (Tigris / Apple tvOS style) -->
+      <section aria-label="Pinned Applications">
+        <div id="glass-dock" class="w-full rounded-xl bg-focus-ring/10 backdrop-blur-2xl border border-focus-ring/35 p-gutter-md shadow-2xl">
+          <div id="dock-grid" class="grid grid-cols-5 gap-gutter-lg items-stretch">
+            <button type="button" data-nav-row="1" data-nav-col="0" data-app-name="CinemaStream" class="tv-focusable is-focused group relative aspect-video rounded-md bg-dark-surface-container-high border border-dark-outline-variant/60 p-4 flex flex-col justify-between text-left overflow-hidden">
+              <div class="flex items-center justify-between w-full">
+                <span class="w-10 h-10 rounded-sm bg-dark-primary/20 text-dark-primary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">movie</span>
+                </span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">4K HDR</span>
+              </div>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">CinemaStream</span>
+            </button>
+
+            <button type="button" data-nav-row="1" data-nav-col="1" data-app-name="StreamTube" class="tv-focusable group relative aspect-video rounded-md bg-dark-surface-container-high border border-dark-outline-variant/60 p-4 flex flex-col justify-between text-left overflow-hidden">
+              <div class="flex items-center justify-between w-full">
+                <span class="w-10 h-10 rounded-sm bg-dark-error/20 text-dark-error flex items-center justify-center">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">smart_display</span>
+                </span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Live</span>
+              </div>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">StreamTube</span>
+            </button>
+
+            <button type="button" data-nav-row="1" data-nav-col="2" data-app-name="OnTV Channels" class="tv-focusable group relative aspect-video rounded-md bg-dark-surface-container-high border border-dark-outline-variant/60 p-4 flex flex-col justify-between text-left overflow-hidden">
+              <div class="flex items-center justify-between w-full">
+                <span class="w-10 h-10 rounded-sm bg-dark-tertiary/20 text-dark-tertiary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">live_tv</span>
+                </span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Guide</span>
+              </div>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">OnTV Channels</span>
+            </button>
+
+            <button type="button" data-nav-row="1" data-nav-col="3" data-app-name="SoundStage" class="tv-focusable group relative aspect-video rounded-md bg-dark-surface-container-high border border-dark-outline-variant/60 p-4 flex flex-col justify-between text-left overflow-hidden">
+              <div class="flex items-center justify-between w-full">
+                <span class="w-10 h-10 rounded-sm bg-dark-secondary/20 text-dark-secondary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">graphic_eq</span>
+                </span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Spatial</span>
+              </div>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">SoundStage</span>
+            </button>
+
+            <button type="button" data-nav-row="1" data-nav-col="4" data-app-name="More Apps" class="tv-focusable group relative aspect-video rounded-md bg-dark-surface-container-high border border-dark-outline-variant/60 p-4 flex flex-col justify-between text-left overflow-hidden">
+              <div class="flex items-center justify-between w-full">
+                <span class="w-10 h-10 rounded-sm bg-dark-surface-container-highest text-dark-on-surface flex items-center justify-center">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">apps</span>
+                </span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">14 installed</span>
+              </div>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">More Apps</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Keep Watching Shelf (with honest empty-state toggle) -->
+      <section aria-label="Keep Watching" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Keep Watching</h2>
+          <div class="flex items-center gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface px-3 py-1 rounded-full bg-dark-surface/45 backdrop-blur-md">Arrows navigate · M for App Menu</span>
+            <button type="button" id="empty-state-toggle" data-nav-row="2" data-nav-col="0" class="tv-focusable px-3 py-1 rounded-full bg-dark-surface-container/80 border border-dark-outline-variant/60 text-dark-on-surface">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Toggle Empty</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="keep-watching-grid" class="grid grid-cols-4 gap-gutter-lg items-stretch">
+          <div role="button" tabindex="0" data-nav-row="2" data-nav-col="1" class="tv-focusable rounded-md bg-dark-surface/35 backdrop-blur-xl border border-focus-ring/25 p-4 flex items-center gap-gutter-md text-left cursor-pointer">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBnE_1Xj4R8NCERM79pHYsykDDIU6wifDxYFKdfp6V190gamTbVeCUz4OgayuLHIMtMCLHSr7OweeEeCi0hG3cDEgwmt7f-VT_mycYRR_4mnX3_-KOUq7ozj_eR4pGxfT75IL6AthHN2PXmFmMveYm9Ke6YoyExU_FD5pMPEPBBCS1QvigGN9_-xcoydI7h9LwpC3aHyqg-hYAZaIEIv0rJiVr9RDVPKYaU_hDgJglCovcQs623sI46GL4tJXiI09ulcQ" alt="Alpine Horizons episode thumbnail" class="w-16 h-12 rounded-sm object-cover shrink-0" data-stitch-original-src="72bda0e95ce40c1d===../../images/wallpaper_mountain_peaks.jpg">
+            <div class="flex flex-col gap-0.5 min-w-0">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface truncate">Alpine Horizons</h3>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">18m left</p>
+            </div>
+          </div>
+
+          <div role="button" tabindex="0" data-nav-row="2" data-nav-col="2" class="tv-focusable rounded-md bg-dark-surface/35 backdrop-blur-xl border border-focus-ring/25 p-4 flex items-center gap-gutter-md text-left cursor-pointer">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPPu3Vv49XlVuILR0J3B8jmgiPGJJNvEcWcqTFJVdMUZhiBOaB8dWKgAQr_-Y-2v_pNaLpKNORZy3cVstx0kamkdTnj8CjH8LWoHJGz5XiDrawpPAK-86QSYlLC-u8bCHVh5MhvyO9GAvDUD6h_zl1aceCrwYudc3CHgJyEIYDEOh7nSuFgNT4v6akTcuTh7wjdVVQieYk1EFWYZIxj984cT29W3flnFrDdpQLTXD-gP5NG8gQzOcfa7uR" alt="Evening World Desk thumbnail" class="w-16 h-12 rounded-sm object-cover shrink-0" data-stitch-original-src="e3fc617e551e7112===../../images/album_art_ambient.jpg">
+            <div class="flex flex-col gap-0.5 min-w-0">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface truncate">World Desk</h3>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Live TV</p>
+            </div>
+          </div>
+
+          <div role="button" tabindex="0" data-nav-row="2" data-nav-col="3" class="tv-focusable rounded-md bg-dark-surface/35 backdrop-blur-xl border border-focus-ring/25 p-4 flex items-center gap-gutter-md text-left cursor-pointer">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCSFxA3Fclrwa3Nais5BLHkafeWiY5xidhNOth-9lx2FK2gW9ykPdAtUMbowtcaEH6IoBTPmvxZlyX5JulLmu-AAYO4ofodGo3y_Wkg3CFySzGtAP6ya2a6zQBJBDrWWmuGP6kqRhRvgzuudr27xeVAnyQMg08xC2ZJgACLDie3n_8R9HVUwczjH4RfGXJjrUDuFrwcjqSClMIFFOQVrl8CteJX8B3nbQabKetoV7oNCHvDfxgsStFLF2KAm9hovg" alt="Glacial Waters thumbnail" class="w-16 h-12 rounded-sm object-cover shrink-0" data-stitch-original-src="f251aeb4484915fa===../../images/wallpaper_alpine_lake.jpg">
+            <div class="flex flex-col gap-0.5 min-w-0">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface truncate">Glacial Waters</h3>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">S1 · E3</p>
+            </div>
+          </div>
+
+          <div role="button" tabindex="0" data-nav-row="2" data-nav-col="4" class="tv-focusable rounded-md bg-dark-surface/35 backdrop-blur-xl border border-focus-ring/25 p-4 flex items-center justify-between text-left cursor-pointer">
+            <div class="flex flex-col gap-0.5">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">All Recent</h3>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary">Alex</p>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-dark-on-surface-variant" aria-hidden="true">arrow_forward</span>
+          </div>
+        </div>
+
+        <!-- Empty State (hidden by default, shown when toggled) -->
+        <div id="keep-watching-empty" class="hidden rounded-md bg-dark-surface-container/75 backdrop-blur-xl border border-dark-outline-variant/50 p-gutter-lg flex items-center justify-between">
+          <div class="flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-md text-dark-on-surface-variant" aria-hidden="true">history_toggle_off</span>
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Nothing in Keep Watching yet</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Recent apps and supported media sessions will appear here automatically.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Long-Press OK App Context Menu Dialog -->
+    <dialog id="app-context-dialog" class="rounded-lg bg-dark-surface-container/90 backdrop-blur-2xl border border-dark-outline-variant text-dark-on-surface p-gutter-lg w-96 shadow-2xl">
+      <header class="flex items-center justify-between mb-gutter-md">
+        <div>
+          <h3 id="ctx-app-title" data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">CinemaStream</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Long-press OK options</p>
+        </div>
+        <button id="ctx-close-btn" type="button" aria-label="Close menu" class="w-10 h-10 rounded-full bg-dark-surface-container-high flex items-center justify-center text-dark-on-surface">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </header>
+      <div class="flex flex-col gap-gutter-sm">
+        <button type="button" class="ctx-action w-full px-5 py-3 rounded-full bg-dark-surface-container-high border border-dark-outline-variant text-left flex items-center gap-3 hover:border-focus-ring">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_with</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Move</span>
+        </button>
+        <button type="button" class="ctx-action w-full px-5 py-3 rounded-full bg-dark-surface-container-high border border-dark-outline-variant text-left flex items-center gap-3 hover:border-focus-ring">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility_off</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Hide from Home</span>
+        </button>
+        <button type="button" class="ctx-action w-full px-5 py-3 rounded-full bg-dark-surface-container-high border border-dark-outline-variant text-left flex items-center gap-3 hover:border-focus-ring">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">info</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">App Info</span>
+        </button>
+        <button type="button" class="ctx-action w-full px-5 py-3 rounded-full bg-dark-error/20 border border-dark-error/40 text-dark-error text-left flex items-center gap-3 hover:border-focus-ring">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Uninstall</span>
+        </button>
+      </div>
+    </dialog>
+  </div>
+
+  <script>
+    (function () {
+      let curRow = 1;
+      let curCol = 0;
+      let isNightMode = true;
+      let isEmpty = false;
+      let isPlaying = true;
+
+      const wallpaperImg = document.getElementById('wallpaper-img');
+      const glassDock = document.getElementById('glass-dock');
+      const modeLabel = document.getElementById('mode-label');
+      const kwGrid = document.getElementById('keep-watching-grid');
+      const kwEmpty = document.getElementById('keep-watching-empty');
+      const ctxDialog = document.getElementById('app-context-dialog');
+      const ctxTitle = document.getElementById('ctx-app-title');
+      const playIcon = document.getElementById('play-state-icon');
+
+      function getFocusable(row, col) {
+        return document.querySelector('[data-nav-row="' + row + '"][data-nav-col="' + col + '"]');
+      }
+
+      function setFocus(row, col) {
+        const next = getFocusable(row, col);
+        if (!next) return;
+        document.querySelectorAll('.tv-focusable.is-focused').forEach(el => el.classList.remove('is-focused'));
+        next.classList.add('is-focused');
+        next.focus({ preventScroll: true });
+        curRow = row;
+        curCol = col;
+      }
+
+      function toggleMode() {
+        isNightMode = !isNightMode;
+        if (isNightMode) {
+          wallpaperImg.classList.remove('opacity-0');
+          glassDock.classList.add('backdrop-blur-2xl', 'bg-dark-surface-container/60');
+          glassDock.classList.remove('bg-dark-surface-container-low');
+          modeLabel.textContent = 'Night Mode';
+        } else {
+          wallpaperImg.classList.add('opacity-0');
+          glassDock.classList.remove('backdrop-blur-2xl', 'bg-dark-surface-container/60');
+          glassDock.classList.add('bg-dark-surface-container-low');
+          modeLabel.textContent = 'Classic Mode';
+        }
+      }
+
+      function toggleEmpty() {
+        isEmpty = !isEmpty;
+        kwGrid.classList.toggle('hidden', isEmpty);
+        kwEmpty.classList.toggle('hidden', !isEmpty);
+      }
+
+      document.getElementById('mode-toggle-btn').addEventListener('click', toggleMode);
+      document.getElementById('empty-state-toggle').addEventListener('click', toggleEmpty);
+      document.getElementById('ctx-close-btn').addEventListener('click', () => ctxDialog.close());
+      document.querySelectorAll('.ctx-action').forEach(btn => btn.addEventListener('click', () => ctxDialog.close()));
+
+      document.querySelectorAll('.tv-focusable').forEach(el => {
+        el.addEventListener('click', () => {
+          const r = Number(el.dataset.navRow);
+          const c = Number(el.dataset.navCol);
+          setFocus(r, c);
+          if (el.dataset.action === 'now-playing') {
+            isPlaying = !isPlaying;
+            playIcon.textContent = isPlaying ? 'pause_circle' : 'play_circle';
+          }
+        });
+      });
+
+      document.getElementById('weather-widget-btn').addEventListener('click', () => {
+        const wCities = [
+          { temp: '18°C', cond: 'Partly Cloudy', city: 'Seattle · H:20° L:11°', icon: 'partly_cloudy_day' },
+          { temp: '14°C', cond: 'Clear Night', city: 'Tokyo · H:16° L:9°', icon: 'nights_stay' },
+          { temp: '11°C', cond: 'Light Rain', city: 'London · H:13° L:8°', icon: 'rainy' },
+          { temp: '9°C', cond: 'Crisp & Clear', city: 'New York · H:12° L:5°', icon: 'wb_sunny' }
+        ];
+        const cur = Number(document.getElementById('weather-widget-btn').dataset.cityIdx || 0);
+        const nextIdx = (cur + 1) % wCities.length;
+        const c = wCities[nextIdx];
+        document.getElementById('weather-widget-btn').dataset.cityIdx = String(nextIdx);
+        document.getElementById('home-weather-temp').textContent = c.temp;
+        document.getElementById('home-weather-cond').textContent = c.cond;
+        document.getElementById('home-weather-city').textContent = c.city;
+        document.getElementById('home-weather-icon').textContent = c.icon;
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (ctxDialog.open) {
+          if (e.key === 'Escape' || e.key === 'Backspace') {
+            e.preventDefault();
+            ctxDialog.close();
+          }
+          return;
+        }
+        const maxCol = curRow === 0 ? 5 : 4;
+        if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          setFocus(curRow, Math.min(maxCol, curCol + 1));
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          setFocus(curRow, Math.max(0, curCol - 1));
+        } else if (e.key === 'ArrowDown') {
+          e.preventDefault();
+          setFocus(Math.min(2, curRow + 1), Math.min(4, curCol));
+        } else if (e.key === 'ArrowUp') {
+          e.preventDefault();
+          setFocus(Math.max(0, curRow - 1), curCol);
+        } else if (e.key.toLowerCase() === 'm' && curRow === 1) {
+          e.preventDefault();
+          const active = getFocusable(curRow, curCol);
+          ctxTitle.textContent = active?.dataset.appName || 'App Options';
+          ctxDialog.showModal();
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>
