@@ -11,6 +11,7 @@ import android.view.Gravity
 import android.view.View
 import android.view.ViewGroup
 import android.widget.Button
+import android.widget.GridLayout
 import android.widget.LinearLayout
 import android.widget.TextClock
 import android.widget.TextView
@@ -102,7 +103,7 @@ class NativeLauncherActivity : Activity() {
         }
         root.addView(appsTitle)
 
-        val appGrid = android.widget.GridLayout(this).apply {
+        val appGrid = GridLayout(this).apply {
             columnCount = 5
             rowCount = GridLayout.UNDEFINED
             useDefaultMargins = true
@@ -130,7 +131,7 @@ class NativeLauncherActivity : Activity() {
 
             appGrid.addView(
                 appButton,
-                android.widget.GridLayout.LayoutParams().apply {
+                GridLayout.LayoutParams().apply {
                     width = 220
                     height = 105
                 }
